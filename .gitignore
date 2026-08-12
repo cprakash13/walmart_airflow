@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+.DS_Store
+.gitkeep
+
+# Virtual environments
+.venv
+
+target/
+dbt_packages/
+logs/
+.env
+.user.yml
+profiles.yml

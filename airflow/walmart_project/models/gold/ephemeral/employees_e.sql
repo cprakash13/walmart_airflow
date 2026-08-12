@@ -1,0 +1,13 @@
+SELECT
+    DISTINCT
+    employee_id,
+    employee_first_name,
+    employee_last_name,
+    employee_email,
+    employee_job_title,
+    employee_created_timestamp,
+    employee_updated_timestamp,
+    employee_is_active,
+    employee_processed_at
+FROM 
+    {{ ref('obt') }}

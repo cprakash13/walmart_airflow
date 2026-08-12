@@ -1,0 +1,10 @@
+snapshots:
+  - name: order_items_d
+    relation: ref('order_items_e')
+    config: 
+        schema: gold
+        database: walmart
+        unique_key: order_item_id
+        strategy: timestamp
+        updated_at: order_item_updated_timestamp
+        dbt_valid_to_current: "to_date('9999-12-31')"
